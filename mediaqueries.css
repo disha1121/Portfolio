@@ -1,104 +1,161 @@
 @media screen and (max-width: 1400px) {
-    #profile {
-      height: 83vh;
-      margin-bottom: 6rem;
-    }
-    .about-containers {
-      flex-wrap: wrap;
-    }
-    #contact,
-    #projects {
-      height: fit-content;
-    }
+  section {
+    margin: 0 4.5rem;
   }
-  
-  @media screen and (max-width: 1200px) {
-    #desktop-nav {
-      display: none;
-    }
-    #hamburger-nav {
-      display: flex;
-    }
-    #experience,
-    .experience-details-container {
-      margin-top: 2rem;
-    }
-    #profile,
-    .section-container {
-      display: block;
-    }
-    .arrow {
-      display: none;
-    }
-    section,
-    .section-container {
-      height: fit-content;
-    }
-    section {
-      margin: 0 5%;
-    }
-    .section__pic-container {
-      width: 275px;
-      height: 275px;
-      margin: 0 auto 2rem;
-    }
-    .about-containers {
-      margin-top: 0;
-    }
+
+  #profile {
+    grid-template-columns: minmax(250px, 340px) minmax(320px, 1fr);
+    gap: 2.5rem;
   }
-  
-  @media screen and (max-width: 600px) {
-    #contact,
-    footer {
-      height: 40vh;
-    }
-    #profile {
-      height: 83vh;
-      margin-bottom: 0;
-    }
-    article {
-      font-size: 1rem;
-    }
-    footer nav {
-      height: fit-content;
-      margin-bottom: 2rem;
-    }
-    .about-containers,
-    .contact-info-upper-container,
-    .btn-container {
-      flex-wrap: wrap;
-    }
-    .contact-info-container {
-      margin: 0;
-    }
-    .contact-info-container p,
-    .nav-links li a {
-      font-size: 1rem;
-    }
-    .experience-sub-title {
-      font-size: 1.25rem;
-    }
-    .logo {
-      font-size: 1.5rem;
-    }
-    .nav-links {
-      flex-direction: column;
-      gap: 0.5rem;
-      text-align: center;
-    }
-    .section__pic-container {
-      width: auto;
-      height: 46vw;
-      justify-content: center;
-    }
-    .section__text__p2 {
-      font-size: 1.25rem;
-    }
-    .title {
-      font-size: 2rem;
-    }
-    .text-container {
-      text-align: justify;
-    }
+
+  .hero-backdrop {
+    inset: 16% 2% auto;
+    height: 64%;
   }
-  
+
+  .about-containers {
+    flex-wrap: wrap;
+  }
+
+  #projects .about-containers {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #contact,
+  #projects {
+    min-height: fit-content;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  #desktop-nav {
+    display: none;
+  }
+
+  #hamburger-nav {
+    display: flex;
+  }
+
+  nav {
+    padding: 0 5%;
+    justify-content: space-between;
+  }
+
+  #profile,
+  .section-container {
+    display: block;
+  }
+
+  .arrow {
+    display: none;
+  }
+
+  section {
+    margin: 0 5%;
+    min-height: fit-content;
+    padding: 5rem 0 3rem;
+  }
+
+  .section__pic-container {
+    width: min(100%, 320px);
+    margin: 0 auto 2rem;
+  }
+
+  .section__text {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .btn-container,
+  #socials-container,
+  .hero-metrics {
+    justify-content: center;
+  }
+
+  .experience-details-container {
+    margin-top: 2rem;
+  }
+
+  .project-copy {
+    min-height: auto;
+  }
+
+  #projects .about-containers {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-backdrop {
+    inset: 8% 0 auto;
+    height: 88%;
+    transform: none;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  nav {
+    height: 12vh;
+  }
+
+  .logo {
+    font-size: 1.5rem;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+
+  section {
+    margin: 0 1.25rem;
+    padding: 4rem 0 2rem;
+  }
+
+  #profile {
+    padding-top: 1rem;
+  }
+
+  .title {
+    font-size: 2.3rem;
+  }
+
+  .section__text__p2 {
+    font-size: 1.2rem;
+  }
+
+  .btn,
+  .metric-card,
+  .details-container,
+  #contact-form {
+    width: 100%;
+  }
+
+  .hero-metrics,
+  .about-containers,
+  .btn-container {
+    flex-direction: column;
+  }
+
+  .project-media {
+    height: 200px;
+  }
+
+  article {
+    width: 100%;
+  }
+
+  .project-media,
+  .project-img,
+  .project-placeholder {
+    height: 200px;
+  }
+
+  footer {
+    height: auto;
+    padding-bottom: 2rem;
+  }
+
+  .text-container {
+    text-align: left;
+  }
+}

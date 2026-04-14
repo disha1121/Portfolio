@@ -1,370 +1,475 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="mediaqueries.css" />
-  </head>
-  <body>
-    <nav id="desktop-nav">
-      <div class="logo">Disha Kanojiya</div>
-      <div>
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </nav>
-    <nav id="hamburger-nav">
-      <div class="logo-wrapper">
-        <span class="logo">Disha Kanojiya</span>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disha Kanojiya | MERN Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- LOADER -->
+<!-- FINAL BOSS LOADER -->
+<div id="loader">
+    <div class="loader-core">
+
+        <h1 class="loader-name">DISHA.EXE</h1>
+
+        <div class="loader-lines">
+            <p class="loader-line">[BOOT] Initializing Neural UI...</p>
+            <p class="loader-line">[SYS] Loading Core Modules...</p>
+            <p class="loader-line">[AUTH] Verifying Identity...</p>
+            <p class="loader-line highlight">✔ Disha Kanojiya Verified</p>
+            <p class="loader-line highlight">✔ MERN Mode Unlocked 🚀</p>
+        </div>
+
+        <div class="loader-bar">
+            <div class="loader-bar-fill"></div>
+        </div>
+
+        <p class="loader-status">Entering Developer Realm...</p>
+
     </div>
+</div>
+
+<!-- OPTIONAL SOUND -->
+<audio id="bootSound" src="boot.mp3"></audio>
+    <!-- 3D Background -->
+    <canvas id="bg-canvas"></canvas>
     
-      <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-          <span></span>
-          <span></span>
-          <span></span>
+    <!-- Particle System -->
+    <div id="particles"></div>
+    
+    <!-- Matrix Rain Effect -->
+    <canvas id="matrix"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="brand-bracket">&lt;</span>
+            <span class="brand-name">DK</span>
+            <span class="brand-bracket">/&gt;</span>
         </div>
-        <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        <ul class="nav-links">
+            <li><a href="#home"><span>01.</span> Home</a></li>
+            <li><a href="#about"><span>02.</span> About</a></li>
+            <li><a href="#tech"><span>03.</span> Tech Stack</a></li>
+            <li><a href="#projects"><span>04.</span> Projects</a></li>
+            <li><a href="#contact"><span>05.</span> Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
         </div>
-      </div>
     </nav>
-    <section id="profile">
-      <div class="section__pic-container">
-        <img src="./assets/profile-pic.png" alt="Disha Kanojiya profile picture" />
-      </div>
-      <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
-        <h1 class="title">Disha Kanojiya</h1>
-        <p class="section__text__p2">Frontend Developer</p>
-        <div class="btn-container">
-          <button
-            class="btn btn-color-2"
-            onclick="window.open('./assets/Disha_Kanojiya_Resume.pdf')"
-          >
-            Download CV
-          </button>
-          <button class="btn btn-color-1" onclick="location.href='./#contact'">
-            Contact Info
-          </button>
-        </div>
-        <div id="socials-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="My LinkedIn profile"
-            class="icon"
-            onclick="location.href='https://linkedin.com/in/disha-k21'"
-          />
-          <img
-            src="./assets/github.png"
-            alt="My Github profile"
-            class="icon"
-            onclick="location.href='https://github.com/disha1121'"
-          />
-        </div>
-      </div>
-    </section>
-    <section id="about">
-      <p class="section__text__p1">Get To Know More</p>
-      <h1 class="title">About Me</h1>
-      <div class="section-container">
-        <div class="section__pic-container">
-          <img
-            src="./assets/about-pic.png"
-            alt="Profile picture"
-            class="about-pic"
-          />
-        </div>
-        <div class="about-details-container">
-          <div class="about-containers">
-            <div class="details-container">
-              <img
-                src="./assets/experience.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <h3>Experience</h3>
-              <p>Fresher <br />Frontend Development</p>
-            </div>
-            <div class="details-container">
-              <img
-                src="./assets/education.png"
-                alt="Education icon"
-                class="icon"
-              />
-              <h3>Education</h3>
-              <p>B.Sc. Bachelors Degree<br />MCA Masters Degree</p>
-            </div>
-          </div>
-          <div class="text-container">
-            <p>
-                Hi, I’m Disha Kanojiya, a passionate Frontend Developer with expertise in HTML, CSS, and JavaScript. I have a Bachelor’s in Computer Science and am currently pursuing an MCA, having expertise in MySQL.
 
-                As a fresher, I’ve worked on projects like a Food Ordering Website(PHP), EasyPG (Android App), showcasing my ability to build functional and user-friendly applications. I’m eager to grow as a frontend developer, contribute to impactful projects, and learn industry best practices.
-            </p>
-          </div>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-left">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <div class="terminal-buttons">
+                            <span class="red"></span>
+                            <span class="yellow"></span>
+                            <span class="green"></span>
+                        </div>
+                        <span class="terminal-title">mern-developer.sh</span>
+                    </div>
+                    <div class="terminal-body">
+                        <p><span class="prompt">$</span> whoami</p>
+                        <p class="output typing-effect">Disha Kanojiya</p>
+                        <p><span class="prompt">$</span> cat role.txt</p>
+                        <p class="output typing-effect">MERN Stack Developer</p>
+                        <p><span class="prompt">$</span> node experience.js</p>
+                        <p class="output typing-effect">Currently @ Floobyte IT Solutions</p>
+                        <p><span class="prompt">$</span> ./skills --list</p>
+                        <p class="output typing-effect">MongoDB | Express.js | React.js | Node.js</p>
+                        <p><span class="cursor-blink">█</span></p>
+                    </div>
+                </div>
+                <div class="hero-text">
+                    <h1 class="glitch-text" data-text="DISHA KANOJIYA">DISHA KANOJIYA</h1>
+                    <div class="role-container">
+                        <span class="bracket">&lt;</span>
+                        <span class="role-text">MERN Stack Developer</span>
+                        <span class="bracket">/&gt;</span>
+                    </div>
+                    <p class="hero-tagline">
+                        Building scalable full-stack applications with cutting-edge technologies.
+                        Turning ideas into powerful digital experiences.
+                    </p>
+                    <div class="hero-cta">
+                        <a href=assets/Disha_Kanojiya_Resume_0001.pdf download class="btn-neon">
+                            <span>Download Resume</span>
+                            <div class="btn-glow"></div>
+                        </a>
+                        <a href="#projects" class="btn-outline">
+                            
+                            <span>View Projects</span>
+                        </a>
+                    </div>
+                    <div class="social-bar">
+                        <a href="https://github.com/disha1121" target="_blank" class="social-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com/in/disha-k21" target="_blank" class="social-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="mailto:dishakanojiya2111@gmail.com" class="social-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="profile-3d">
+                    <div class="profile-ring ring-1"></div>
+                    <div class="profile-ring ring-2"></div>
+                    <div class="profile-ring ring-3"></div>
+                    <div class="profile-image">
+                        <img src="assets/profile-pic.png" alt="Disha Kanojiya">
+                        <div class="image-overlay"></div>
+                        <div class="scan-line"></div>
+                    </div>
+                    <div class="tech-orb orb-1">
+                        <span>M</span>
+                    </div>
+                    <div class="tech-orb orb-2">
+                        <span>E</span>
+                    </div>
+                    <div class="tech-orb orb-3">
+                        <span>R</span>
+                    </div>
+                    <div class="tech-orb orb-4">
+                        <span>N</span>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#experience'"
-      />
-    </section>
-    <section id="experience">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Experience</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Frontend Development</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>HTML</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>CSS</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <!-- <div>
-                  <h3>SASS</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                /> -->
-                <div>
-                  <h3>JavaScript</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <!-- <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>TypeScript</h3>
-                  <p>Basic</p>
-                </div>
-              </article> -->
-              <article>
-              </article>
-            </div>
-          </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">Others</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>MySQL</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <!-- <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>React JS</h3>
-                  <p>Basic</p>
-                </div>
-              </article> -->
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>MS Office</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>GitHub</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#projects'"
-      />
-    </section>
-    <section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-1.png"
-                alt="Project 1"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Portfolio</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-2.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Food Ordering App</h2>
-            
-            <br>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-3.png"
-                alt="Project 3"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Easy PG</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#contact'"
-      />
-    </section>
-    
-
-    <section id="contact">
-      <p class="section_text_p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
-      <div class="contact-form-container">
-        <form id="contact-form">
-          <input type="text" name="name" placeholder="Your Name" required />
-          <input type="email" name="email" placeholder="Your Email" required />
-          <textarea name="message" placeholder="Your Message" required></textarea>
-          <button type="submit" class="btn btn-color-1">Send</button>
-          <p>Note: This project showcases the user interface only and is not connected to any backend services or database.</p>
-        </form>
-      </div>
-      <div id="form-response"></div>
     </section>
 
-    <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">02.</span>
+                <span class="section-text">About Me</span>
+                <div class="title-line"></div>
+            </h2>
+            <div class="about-grid">
+                <div class="about-content">
+                    <div class="text-block">
+                        <p class="highlight-text">
+                            Hey! I'm <span class="neon-text">Disha Kanojiya</span>, a passionate MERN Stack Developer 
+                            currently working at <span class="neon-text">Floobyte IT Solutions</span>.
+                        </p>
+                        <p>
+                            I specialize in building full-stack web applications using MongoDB, Express.js, React.js, 
+                            and Node.js. My journey in web development started with a curiosity about how things work 
+                            on the internet, and has evolved into a passion for creating scalable, user-centric applications.
+                        </p>
+                        <p>
+                            Currently pursuing my <strong>MCA from Shri G.S. Institute of Technology & Science, Indore</strong> 
+                            with a CGPA of 6.5. I completed my <strong>B.Sc in Computer Science from Vardhman College</strong> 
+                            with 85%.
+                        </p>
+                        <p>
+                            At Floobyte IT Solutions, I'm gaining hands-on experience in developing web applications, 
+                            working with AI-based features, and collaborating with senior developers on real-world projects.
+                        </p>
+                    </div>
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <div class="card-icon">📧</div>
+                            <div class="card-details">
+                                <span class="card-label">Email</span>
+                                <span class="card-value">dishakanojiya2111@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="card-icon">📱</div>
+                            <div class="card-details">
+                                <span class="card-label">Phone</span>
+                                <span class="card-value">+91 6263022094</span>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="card-icon">📍</div>
+                            <div class="card-details">
+                                <span class="card-label">Location</span>
+                                <span class="card-value">Bhopal, India</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-container">
+                        <img src="assets/about-pic.png" alt="Disha Kanojiya">
+                        <div class="image-frame"></div>
+                        <div class="image-glow"></div>
+                    </div>
+                </div>
+            </div>
         </div>
-      </nav>
-      <p>Copyright &#169; 2026 Disha Kanojia. All Rights Reserved.</p>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="tech" class="tech-stack">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">03.</span>
+                <span class="section-text">Tech Arsenal</span>
+                <div class="title-line"></div>
+            </h2>
+            <div class="tech-grid">
+                <div class="tech-category">
+                    <h3 class="category-title">
+                        <span class="icon">⚛️</span>
+                        Frontend
+                    </h3>
+                    <div class="tech-list">
+                        <div class="tech-item">
+                            <div class="tech-icon">HTML5</div>
+                            <div class="tech-bar"><div class="tech-progress" style="--progress: 95%"></div></div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">CSS3</div>
+                            <div class="tech-bar"><div class="tech-progress" style="--progress: 90%"></div></div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">JavaScript</div>
+                            <div class="tech-bar"><div class="tech-progress" style="--progress: 85%"></div></div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">React.js</div>
+                            <div class="tech-bar"><div class="tech-progress" style="--progress: 80%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3 class="category-title">
+                        <span class="icon">🚀</span>
+                        Backend
+                    </h3>
+                    <div class="tech-list">
+                        <div class="tech-item">
+                            <div class="tech-icon">Node.js</div>
+                            <div class="tech-bar"><div class="tech-progress" style="--progress: 85%"></div></div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">Express.js</div>
+                            <div class="tech-bar"><div class="tech-progress" style="--progress: 80%"></div></div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">REST APIs</div>
+                            <div class="tech-bar"><div class="tech-progress" style="--progress: 85%"></div></div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">JWT Auth</div>
+                            <div class="tech-bar"><div class="tech-progress" style="--progress: 75%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3 class="category-title">
+                        <span class="icon">💾</span>
+                        Database
+                    </h3>
+                    <div class="tech-list">
+                        <div class="tech-item">
+                            <div class="tech-icon">MongoDB</div>
+                            <div class="tech-bar"><div class="tech-progress" style="--progress: 85%"></div></div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">MySQL</div>
+                            <div class="tech-bar"><div class="tech-progress" style="--progress: 75%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3 class="category-title">
+                        <span class="icon">🛠️</span>
+                        Tools
+                    </h3>
+                    <div class="tech-list">
+                        <div class="tech-item">
+                            <div class="tech-icon">Git & GitHub</div>
+                            <div class="tech-bar"><div class="tech-progress" style="--progress: 80%"></div></div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">VS Code</div>
+                            <div class="tech-bar"><div class="tech-progress" style="--progress: 90%"></div></div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">Cloudinary</div>
+                            <div class="tech-bar"><div class="tech-progress" style="--progress: 75%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">04.</span>
+                <span class="section-text">Featured Projects</span>
+                <div class="title-line"></div>
+            </h2>
+            <div class="projects-grid">
+                <!-- ShopEase -->
+                <div class="project-card featured-project">
+                    <div class="project-badge">⭐ FEATURED</div>
+                    <div class="project-number">01</div>
+                    <div class="project-content">
+                        <h3 class="project-title">ShopEase</h3>
+                        <p class="project-subtitle">Full-Stack E-Commerce Platform</p>
+                        <p class="project-description">
+                            Complete MERN stack e-commerce with 3 portals (Customer, Seller, Admin). Features JWT authentication, 
+                            role-based access control, Cloudinary integration, and MongoDB Atlas. Deployed on Netlify & Render.
+                        </p>
+                        <div class="project-tech-stack">
+                            <span>MongoDB</span>
+                            <span>Express.js</span>
+                            <span>React.js</span>
+                            <span>Node.js</span>
+                            <span>JWT</span>
+                            <span>Cloudinary</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://shopeasefrontend.netlify.app" target="_blank" class="project-link">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+                                </svg>
+                                Live Demo
+                            </a>
+                            <a href="https://github.com/disha1121/ShopEase" target="_blank" class="project-link">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AETHER-OS -->
+                <div class="project-card">
+                    <div class="project-number">02</div>
+                    <div class="project-content">
+                        <h3 class="project-title">AETHER-OS</h3>
+                        <p class="project-subtitle">OS-Style Interface with Terminal</p>
+                        <p class="project-description">
+                            Draggable multi-window OS interface with live terminal, real-time CPU/RAM monitor, and Circuit Breach game using Graph Theory.
+                        </p>
+                        <div class="project-tech-stack">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://graphbreach.netlify.app" target="_blank" class="project-link">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+                                </svg>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food Ordering -->
+                <div class="project-card">
+                    <div class="project-number">03</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Food Ordering System</h3>
+                        <p class="project-subtitle">PHP Web Application</p>
+                        <p class="project-description">
+                            Complete food ordering platform with authentication, restaurant/menu management, cart functionality, and order placement.
+                        </p>
+                        <div class="project-tech-stack">
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">05.</span>
+                <span class="section-text">Get In Touch</span>
+                <div class="title-line"></div>
+            </h2>
+            <div class="contact-wrapper">
+                <div class="contact-terminal">
+                    <div class="terminal-header">
+                        <div class="terminal-buttons">
+                            <span class="red"></span>
+                            <span class="yellow"></span>
+                            <span class="green"></span>
+                        </div>
+                        <span class="terminal-title">contact-info.json</span>
+                    </div>
+                    <div class="terminal-body">
+                        <pre><code>{
+  "developer": "Disha Kanojiya",
+  "role": "MERN Stack Developer",
+  "email": "<span class="neon-text">dishakanojiya2111@gmail.com</span>",
+  "phone": "<span class="neon-text">+91 6263022094</span>",
+  "location": "Bhopal, India",
+  "availability": "<span class="neon-text">Open to opportunities</span>",
+  "socials": {
+    "github": "github.com/disha1121",
+    "linkedin": "linkedin.com/in/disha-k21"
+  }
+}</code></pre>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <h3>Send a Message</h3>
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-neon">
+                        <span>Send Message</span>
+                        <div class="btn-glow"></div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Designed & Built by <span class="neon-text">Disha Kanojiya</span></p>
+            <p>&copy; 2026 All Rights Reserved</p>
+        </div>
     </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="script.js"></script>
-  </body>
+</body>
 </html>
