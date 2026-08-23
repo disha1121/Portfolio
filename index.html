@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Disha Kanojiya | MERN Stack Developer</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=4">
+    <link rel="stylesheet" href="mediaqueries.css">
 </head>
 <body>
     <!-- LOADER -->
@@ -32,7 +33,7 @@
 </div>
 
 <!-- OPTIONAL SOUND -->
-<audio id="bootSound" src="boot.mp3"></audio>
+
     <!-- 3D Background -->
     <canvas id="bg-canvas"></canvas>
     
@@ -77,9 +78,9 @@
                         <span class="terminal-title">mern-developer.sh</span>
                     </div>
                     <div class="terminal-body">
-                        <p><span class="prompt">$</span> whoami</p>
+                        <p><span class="prompt">$</span> who am I</p>
                         <p class="output typing-effect">Disha Kanojiya</p>
-                        <p><span class="prompt">$</span> cat role.txt</p>
+                        <p><span class="prompt">$</span> Domain</p>
                         <p class="output typing-effect">MERN Stack Developer</p>
                         <p><span class="prompt">$</span> node experience.js</p>
                         <p class="output typing-effect">Currently @ Floobyte IT Solutions</p>
@@ -100,13 +101,13 @@
                         Turning ideas into powerful digital experiences.
                     </p>
                     <div class="hero-cta">
-                        <a href=assets/Disha_Kanojiya_Resume_0001.pdf download class="btn-neon">
+                        <a href="./assets/Disha_Kanojiya_Resume.pdf" download="Disha_Kanojiya_Resume.pdf" type="application/pdf" class="btn-neon" id="download-resume">
                             <span>Download Resume</span>
                             <div class="btn-glow"></div>
                         </a>
-                        <a href="#projects" class="btn-outline">
-                            
+                        <a href="#projects" class="btn-outline" id="btn-view-projects">
                             <span>View Projects</span>
+                            <div class="btn-glow"></div>
                         </a>
                     </div>
                     <div class="social-bar">
@@ -135,7 +136,7 @@
                     <div class="profile-ring ring-2"></div>
                     <div class="profile-ring ring-3"></div>
                     <div class="profile-image">
-                        <img src="assets/profile-pic.png" alt="Disha Kanojiya">
+                        <img src="assets/passport.jpeg" alt="Disha Kanojiya">
                         <div class="image-overlay"></div>
                         <div class="scan-line"></div>
                     </div>
@@ -185,6 +186,11 @@
                             At Floobyte IT Solutions, I'm gaining hands-on experience in developing web applications, 
                             working with AI-based features, and collaborating with senior developers on real-world projects.
                         </p>
+                        <ul class="about-highlights">
+                            <li>Built full-stack apps with MongoDB, Express.js, React.js, and Node.js.</li>
+                            <li>Focused on authentication, role-based access, and scalable UI/UX.</li>
+                            <li>Open to internships, freelance work, and full-time opportunities.</li>
+                        </ul>
                     </div>
                     <div class="info-cards">
                         <div class="info-card">
@@ -212,7 +218,7 @@
                 </div>
                 <div class="about-image">
                     <div class="image-container">
-                        <img src="assets/about-pic.png" alt="Disha Kanojiya">
+                        <img src="assets/passport.jpeg" alt="Disha Kanojiya">
                         <div class="image-frame"></div>
                         <div class="image-glow"></div>
                     </div>
@@ -335,9 +341,11 @@
                         <h3 class="project-title">ShopEase</h3>
                         <p class="project-subtitle">Full-Stack E-Commerce Platform</p>
                         <p class="project-description">
-                            Complete MERN stack e-commerce with 3 portals (Customer, Seller, Admin). Features JWT authentication, 
-                            role-based access control, Cloudinary integration, and MongoDB Atlas. Deployed on Netlify & Render.
+                            Built a complete MERN stack marketplace with customer, seller, and admin portals. I implemented secure
+                            authentication, role-based access, media uploads, and a polished multi-role experience that is ready for
+                            real-world use.
                         </p>
+                        <p class="project-impact">Impact: Created a scalable e-commerce workflow with strong access control and modern deployment.</p>
                         <div class="project-tech-stack">
                             <span>MongoDB</span>
                             <span>Express.js</span>
@@ -370,8 +378,10 @@
                         <h3 class="project-title">AETHER-OS</h3>
                         <p class="project-subtitle">OS-Style Interface with Terminal</p>
                         <p class="project-description">
-                            Draggable multi-window OS interface with live terminal, real-time CPU/RAM monitor, and Circuit Breach game using Graph Theory.
+                            Designed a futuristic desktop-style experience with draggable windows, a live terminal, and an interactive
+                            system simulation that makes technical concepts feel immersive and engaging.
                         </p>
+                        <p class="project-impact">Impact: Showcased interactive UI design and playful product storytelling in a browser-based experience.</p>
                         <div class="project-tech-stack">
                             <span>HTML5</span>
                             <span>CSS3</span>
@@ -395,8 +405,10 @@
                         <h3 class="project-title">Food Ordering System</h3>
                         <p class="project-subtitle">PHP Web Application</p>
                         <p class="project-description">
-                            Complete food ordering platform with authentication, restaurant/menu management, cart functionality, and order placement.
+                            Developed a food ordering system with user authentication, restaurant management, cart flow, and order placement,
+                            giving the project a complete end-to-end experience.
                         </p>
+                        <p class="project-impact">Impact: Demonstrated practical CRUD flows and a polished customer-facing workflow.</p>
                         <div class="project-tech-stack">
                             <span>PHP</span>
                             <span>MySQL</span>
@@ -441,16 +453,18 @@
 }</code></pre>
                     </div>
                 </div>
-                <form class="contact-form">
+               <form class="contact-form" action="https://formspree.io/f/mppaagkv" method="POST">
                     <h3>Send a Message</h3>
                     <div class="form-group">
-                        <input type="text" placeholder="Your Name" required>
+<input type="text" name="name" placeholder="Your Name" required>
                     </div>
                     <div class="form-group">
-                        <input type="email" placeholder="Your Email" required>
+                       
+<input type="email" name="email" placeholder="Your Email" required>
                     </div>
                     <div class="form-group">
-                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                       
+<textarea name="message" placeholder="Your Message" rows="5" required></textarea>
                     </div>
                     <button type="submit" class="btn-neon">
                         <span>Send Message</span>
@@ -469,7 +483,7 @@
         </div>
     </footer>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js" crossorigin="anonymous"></script>
+    <script src="script.js?v=4"></script>
 </body>
 </html>

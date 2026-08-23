@@ -1,161 +1,118 @@
-@media screen and (max-width: 1400px) {
-  section {
-    margin: 0 4.5rem;
-  }
-
-  #profile {
-    grid-template-columns: minmax(250px, 340px) minmax(320px, 1fr);
-    gap: 2.5rem;
-  }
-
-  .hero-backdrop {
-    inset: 16% 2% auto;
-    height: 64%;
-  }
-
-  .about-containers {
-    flex-wrap: wrap;
-  }
-
-  #projects .about-containers {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  #contact,
-  #projects {
-    min-height: fit-content;
-  }
-}
-
-@media screen and (max-width: 1200px) {
-  #desktop-nav {
-    display: none;
-  }
-
-  #hamburger-nav {
-    display: flex;
-  }
-
-  nav {
-    padding: 0 5%;
-    justify-content: space-between;
-  }
-
-  #profile,
-  .section-container {
-    display: block;
-  }
-
-  .arrow {
-    display: none;
-  }
-
-  section {
-    margin: 0 5%;
-    min-height: fit-content;
-    padding: 5rem 0 3rem;
-  }
-
-  .section__pic-container {
-    width: min(100%, 320px);
-    margin: 0 auto 2rem;
-  }
-
-  .section__text {
-    max-width: 100%;
-    text-align: center;
-  }
-
-  .btn-container,
-  #socials-container,
-  .hero-metrics {
-    justify-content: center;
-  }
-
-  .experience-details-container {
-    margin-top: 2rem;
-  }
-
-  .project-copy {
-    min-height: auto;
-  }
-
-  #projects .about-containers {
+@media (max-width: 1200px) {
+  .hero-container {
     grid-template-columns: 1fr;
+    gap: 40px;
   }
 
-  .hero-backdrop {
-    inset: 8% 0 auto;
-    height: 88%;
-    transform: none;
+  .hero-right {
+    order: -1;
+  }
+
+  .profile-3d {
+    width: 320px;
+    height: 320px;
+  }
+
+  .about-grid,
+  .contact-wrapper,
+  .journey-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
   }
 }
 
-@media screen and (max-width: 600px) {
-  nav {
-    height: 12vh;
-  }
-
-  .logo {
-    font-size: 1.5rem;
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 24px;
   }
 
   .nav-links {
+    position: fixed;
+    right: -100%;
+    top: 70px;
     flex-direction: column;
-    gap: 0.5rem;
-    text-align: center;
+    align-items: flex-start;
+    background: rgba(10, 14, 39, 0.98);
+    width: min(80%, 320px);
+    height: calc(100vh - 70px);
+    padding: 32px 24px;
+    border-left: 1px solid rgba(0, 255, 255, 0.2);
+    gap: 20px;
   }
 
-  section {
-    margin: 0 1.25rem;
-    padding: 4rem 0 2rem;
+  .nav-links.active {
+    right: 0;
   }
 
-  #profile {
-    padding-top: 1rem;
+  .hamburger {
+    display: flex;
   }
 
-  .title {
-    font-size: 2.3rem;
+  .hero,
+  .about,
+  .tech-stack,
+  .projects,
+  .contact {
+    padding: 90px 24px 60px;
   }
 
-  .section__text__p2 {
-    font-size: 1.2rem;
+  .glitch-text {
+    font-size: 2.2rem;
   }
 
-  .btn,
-  .metric-card,
-  .details-container,
-  #contact-form {
+  .hero-cta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .btn-neon,
+  .btn-outline {
     width: 100%;
   }
 
-  .hero-metrics,
-  .about-containers,
-  .btn-container {
-    flex-direction: column;
+  .container {
+    padding: 0 24px;
   }
 
-  .project-media {
-    height: 200px;
+  .project-card,
+  .tech-category,
+  .contact-form,
+  .contact-terminal {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 14px 16px;
   }
 
-  article {
-    width: 100%;
+  .brand-name {
+    font-size: 1rem;
   }
 
-  .project-media,
-  .project-img,
-  .project-placeholder {
-    height: 200px;
+  .glitch-text {
+    font-size: 1.8rem;
   }
 
-  footer {
-    height: auto;
-    padding-bottom: 2rem;
+  .role-container {
+    font-size: 1.1rem;
   }
 
-  .text-container {
-    text-align: left;
+  .hero-tagline {
+    font-size: 1rem;
+  }
+
+  .social-bar {
+    gap: 12px;
+  }
+
+  .profile-3d {
+    width: 240px;
+    height: 240px;
+  }
+
+  .container {
+    padding: 0 16px;
   }
 }
